@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Privacy Self-Audit"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A self-audit page: search with your own photo and see what is public."
